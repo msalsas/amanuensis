@@ -6,6 +6,8 @@ A local-first pipeline for running an AI persona on Mastodon and Bluesky. The pi
 
 Everything runs on a local GPU machine. No cloud LLM calls.
 
+**See it live:** [Mastodon](https://hachyderm.io/@alexa_pavlova) · [Bluesky](https://bsky.app/profile/alexapavlova.bsky.social) — now disclosed as AI, no longer posting.
+
 ![Telegram approval card: a generated post with its image and per-platform versions, above approve / regenerate / cancel buttons](docs/img/telegram-approval.jpg)
 
 *Every post is reviewed on a phone before it publishes — approve, regenerate text or image, or cancel.*
