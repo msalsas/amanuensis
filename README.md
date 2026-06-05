@@ -18,7 +18,7 @@ Everything runs on a local GPU machine. No cloud LLM calls.
 
 The hard part wasn't generating text, it was stopping the model from fabricating technical detail. The short version: factual-only source summaries, deterministic cleanup before any LLM judgment, a regex pre-screen in front of an LLM grounding check, titles-only memory, and a human approving every post over Telegram.
 
-Full write-up of the design and what broke along the way: [write-up](#) <!-- TODO: dev.to post URL -->.
+Full write-up of the design and what broke along the way: [write-up](https://dev.to/msalsas/building-an-ai-persona-that-doesnt-lie-the-parts-nobody-bothers-to-build-33ii).
 
 ---
 
