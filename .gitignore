@@ -1,0 +1,13 @@
+/__pycache__/
+/*/__pycache__/
+/venv/
+/.venv/
+*.egg-info/
+profiles/*/.url_cache/
+/.env
+/logs
+profiles/*/generated/
+profiles/*/memory.sqlite
+/.claude/settings.local.json
+queue.sqlite
+comments.sqlite
